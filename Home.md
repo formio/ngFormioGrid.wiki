@@ -15,11 +15,6 @@
         <td>The url to the Form.io resource you would like to display</td>
     </tr>
     <tr>
-        <td>buttons (optional)</td>
-        <td>Array</td>
-        <td>COMING SOON</td>
-    </tr>
-    <tr>
         <td>columns (optional) </td>
         <td>Array</td>
         <td>COMING SOON</td>
