@@ -106,8 +106,7 @@ There are many other parameters the allow you to govern the behavior of the grid
 
 #### Custom Columns
 
-`
-<formio-grid src="'https://examples.form.io/example'" columns="[
+`<formio-grid src="'https://examples.form.io/example'" columns="[
   {
     field: 'data.firstName',
     key: 'firstName',
